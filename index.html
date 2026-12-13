@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palak's Little Birthday World 💗</title>
+<style>
+:root{--pink:#f7c8dc;--rose:#c879a0;--lav:#d9ceff;--ink:#604d69}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,serif;background:linear-gradient(145deg,#fff0f6,#f0edff 55%,#ffeaf3);overflow-x:hidden}
+main{width:min(92%,720px);margin:auto;padding:24px 0 45px;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.page{display:none;text-align:center;animation:fade .55s ease}.page.active{display:block}
+.panel{background:#ffffffd9;border:1px solid #fff;border-radius:30px;padding:clamp(23px,5vw,42px) clamp(18px,5vw,38px);box-shadow:0 18px 55px #a98bb52b}
+.kicker{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#ad80a8}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.05;color:#bd78a3;font-weight:normal;margin:17px 0}
+h2{font-size:clamp(27px,6vw,38px);font-weight:normal;color:#a477ad;margin:12px 0 18px}
+p{font-size:18px;line-height:1.85;margin:14px auto;max-width:560px}
+.small{font:14px/1.8 Arial,sans-serif;color:#8b7892}
+button{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(110deg,#efb9d2,#cfc2ff);color:#594665;font-weight:bold;font-size:15px;cursor:pointer;margin:10px 5px;box-shadow:0 8px 22px #b99acb45}
+button:active{transform:scale(.98)}.nav{margin-top:20px}
+.emoji{font-size:58px;margin:10px}
+.progress{display:flex;justify-content:center;gap:8px;margin:18px}
+.dot{width:8px;height:8px;border-radius:50%;background:#e7cce0}.dot.on{background:#bd78a3}
+.gift-stage{height:260px;position:relative;max-width:360px;margin:12px auto 0}
+.gift-area{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:190px;height:180px;cursor:pointer;display:grid;place-items:end center;z-index:2}
+.gift{position:relative;width:150px;height:105px;background:#e99abc;border-radius:8px 8px 14px 14px;box-shadow:0 12px 22px #b77b9c40;transition:transform .55s}
+.gift:before{content:"";position:absolute;left:62px;top:0;width:27px;height:100%;background:#fff0f7}
+.lid{position:absolute;z-index:3;top:36px;left:10px;width:170px;height:36px;border-radius:8px;background:#d78ab0;transition:transform .8s,top .8s}
+.lid:before{content:"";position:absolute;left:72px;width:25px;height:100%;background:#fff0f7}
+.bow{position:absolute;top:-20px;left:67px;width:42px;height:28px;border:8px solid #b889d3;border-radius:50% 50% 5px 50%;transform:rotate(18deg)}
+.teddy{position:absolute;z-index:1;left:50%;bottom:74px;transform:translate(-50%,95px) scale(.55);opacity:0;font-size:94px;line-height:1;transition:transform 1s cubic-bezier(.2,.85,.25,1.2),opacity .4s}
+.teddy-letter{position:absolute;z-index:4;left:calc(50% + 22px);bottom:128px;opacity:0;transform:translate(-50%,55px) rotate(-8deg) scale(.5);background:#fffafc;border:2px solid #efc4d8;border-radius:13px;padding:9px 11px;font:12px Arial,sans-serif;color:#a05f88;box-shadow:0 6px 18px #9b709633;transition:all .8s .35s}
+.teddy-letter:after{content:"";position:absolute;bottom:-8px;left:18px;width:13px;height:13px;background:#fffafc;border-right:2px solid #efc4d8;border-bottom:2px solid #efc4d8;transform:rotate(45deg)}
+.gift-area.open .lid{top:-18px;transform:rotate(-28deg) translate(-22px,-16px)}
+.gift-area.open .gift{transform:translateY(12px)}
+.gift-area.open~.teddy{opacity:1;transform:translate(-50%,-18px) scale(1)}
+.gift-area.open~.teddy-letter{opacity:1;transform:translate(-50%,-10px) rotate(-4deg) scale(1)}
+.gift-note{display:none;margin:12px auto 0;padding:19px;border-radius:20px;background:#fff5fb;animation:fade .6s;max-width:480px}
+.gift-note.show{display:block}
+.gift-note p{font-size:16px;line-height:1.7}
+footer{font:12px Arial,sans-serif;color:#a58ba8;margin-top:22px}
+.float{position:fixed;bottom:-35px;pointer-events:none;opacity:.65;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style></head>
+<body><main>
+<div class="progress"><span class="dot on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+<section class="page active" id="p1"><div class="panel">
+<div class="kicker">a little birthday world made for you</div><div class="emoji">🦋🌷</div>
+<h1>Happy Birthday,<br>Palak! 💗</h1>
+<p>Today is all about you — your smiles, your dreams, and all the lovely little things that make you, you.</p>
+<p class="small">A tiny surprise is waiting on the next page…</p>
+<button onclick="go(2)">Start the surprise ✨</button></div></section>
+<section class="page" id="p2"><div class="panel">
+<div class="kicker">page two · a little wish</div><div class="emoji">🎀</div><h2>A day as lovely as you</h2>
+<p>May your birthday be sprinkled with laughter, wrapped in love, and filled with moments you’ll want to remember forever.</p>
+<p>May the year ahead bring kind people, exciting adventures, peaceful days, and countless reasons to smile. 🌸</p>
+<button onclick="go(1)">← Back</button><button onclick="go(3)">Find your gift 🎁</button></div></section>
+<section class="page" id="p3"><div class="panel">
+<div class="kicker">page three · your little gift</div><h2>A special delivery for you!</h2>
+<p class="small">Tap the gift box… someone has a letter for you. 💕</p>
+<div class="gift-stage">
+  <div class="teddy" aria-hidden="true">🧸</div>
+  <div class="teddy-letter" aria-hidden="true">A letter<br>for Palak 💌</div>
+  <div class="gift-area" id="giftArea" onclick="openGift()" role="button" tabindex="0" aria-label="Open birthday gift">
+    <div class="lid"><div class="bow"></div></div><div class="gift"></div>
+  </div>
+</div>
+<div class="gift-note" id="giftNote"><h2>Your little letter 💌</h2>
+<p>Dear Palak, I hope your life is filled with genuine smiles, lovely surprises, kind people, and dreams that come true one by one. Keep shining and never stop being your wonderful self. You deserve all the happiness in the world. 💗</p>
+<strong>Have the sweetest birthday ever! 🌷</strong></div>
+<button onclick="go(2)">← Back</button><button onclick="go(4)">One last thing 💌</button>
+</div></section>
+<section class="page" id="p4"><div class="panel">
+<div class="kicker">page four · from the heart</div><div class="emoji">🌙💞</div><h2>Dear Palak,</h2>
+<p>I hope you always find little reasons to be happy, courage when things feel difficult, and people who appreciate the beautiful person you are.</p>
+<p>May this new chapter be gentle with you and bring you more joy than you expect. Have the sweetest birthday ever! 🎂</p>
+<div class="emoji">💗✨🌸</div><p class="small">Made with warm wishes, just for you.</p>
+<button onclick="go(1)">Replay the surprise ↻</button></div></section>
+<footer>four little pages · one big birthday wish ♡</footer></main>
+<script>
+function go(n){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById('p'+n).classList.add('active');document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===n-1));window.scrollTo({top:0,behavior:'smooth'});}
+function openGift(){const box=document.getElementById('giftArea');box.classList.add('open');document.getElementById('giftNote').classList.add('show');}
+const symbols=['♡','✦','💗','🌸','✨'];for(let i=0;i<22;i++){let e=document.createElement('span');e.className='float';e.textContent=symbols[i%symbols.length];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(8+Math.random()*8)+'s';e.style.animationDelay=Math.random()*10+'s';e.style.fontSize=(14+Math.random()*16)+'px';document.body.appendChild(e);}
+</script></body></html>
